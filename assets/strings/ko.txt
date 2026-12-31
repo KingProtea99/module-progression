@@ -1,0 +1,4 @@
+# Progression module text (Korean)
+@format strings 1
+progression.level = 레벨
+progression.points = 기술 점수

@@ -1,0 +1,109 @@
+# MealKit UI (hand-written): level, experience and the skills to spend points on (progression module).
+#   use skills modules/progression/ui/skill_window.ui
+# View model: progression::SkillVm (modules/progression/view/ProgressionView.h). Action: progression.learn (the action's list
+# index is the row). Text: modules/progression/strings (a project line with the same key wins).
+@format ui 1
+board skill_window 1920 1080
+  navigation
+  frame window
+    pos 560 160
+    size 800 hug
+    constraints center center
+    visible open
+    layout column
+    gap 14
+    padding 28 32
+    fill #000000D0
+    radius 16
+    frame head
+      size fill hug
+      layout row
+      align center
+      gap 10
+      text levelLabel
+        key progression.level
+        fontSize 36
+        color #FFFFFF
+      end
+      text level
+        size fill hug
+        content {level}
+        fontSize 36
+        color #FFFFFF
+      end
+      text pointsLabel
+        key progression.points
+        fontSize 22
+        color #FFD27A
+      end
+      text points
+        content {points}
+        fontSize 26
+        color #FFD27A
+      end
+    end
+    frame xpRow
+      size fill hug
+      layout row
+      justify end
+      gap 16
+      text xp
+        content {xp}
+        fontSize 18
+        color #FFFFFFB0
+      end
+      text percent
+        content {progress:pct}
+        fontSize 18
+        color #8EE59B
+      end
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 8
+      list rows
+      frame row
+        size fill hug
+        layout row
+        align center
+        gap 16
+        padding 10 16
+        fill #FFFFFF14
+        radius 10
+        button progression.learn
+        on hover fill #FFFFFF28
+        on focus stroke 2 #FFD86A
+        frame words
+          size fill hug
+          layout column
+          gap 2
+          text label
+            size fill hug
+            content {title}
+            fontSize 24
+            color #FFFFFF
+            when {blocked} color #FFFFFF70
+          end
+          text about
+            size fill hug
+            content {about}
+            visible described
+            fontSize 18
+            color #FFFFFFB0
+          end
+        end
+        text needs
+          content {needs}
+          fontSize 18
+          color #FF8A80
+        end
+        text ranks
+          content {ranks}
+          fontSize 22
+          color #FFFFFF
+        end
+      end
+    end
+  end
+end

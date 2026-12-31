@@ -1,0 +1,18 @@
+# Example skills: copy to your project's assets/skill/ and edit. (Kept under docs/ so a game does not read it by itself.)
+@format skill 1
+
+skill tough
+  title Tough
+  about More health.
+  ranks 3
+
+skill dash
+  title Dash
+  about A short burst of speed.
+  level 3
+
+skill double_dash
+  title Double dash
+  after dash
+  level 5
+  cost 2

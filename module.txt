@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name progression
+version 0.1.0
+engine 0.9.74
+title Levels and Skills
+summary Experience, levels and a skill list you spend points on, written as text
+category characters
+features Skills written as text, no code | Level curve as settings | Skills need levels and other skills | Saved between matches | Ready-made skill screen
+summary.ko 경험치, 레벨, 점수를 써서 배우는 기술 목록
+features.ko 코드 없이 글로 쓰는 기술 | 설정으로 정하는 레벨 곡선 | 레벨과 선행 기술 조건 | 매치가 끝나도 남는 성장 | 바로 쓰는 기술 화면
+tags gameplay xp experience rpg unlock ui
+icon gameplay
+requires sim 0.1
+with stats health quest
