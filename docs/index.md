@@ -81,6 +81,8 @@ if (progression::learn(state.hero, files.book, files.skill("dash")) == progressi
 
 `assets/ui/skill_window.ui` shows the level, experience, points and 8 skills. With the registered system fill it with `fill(vm, component, files, ctx.strings, first)`, from code with `fill(vm, hero, files, progression::needed(hero.level, tuning), ctx.strings, first)`, set `vm.open`, and handle `progression.learn`: the row's `index` is the skill.
 
+A button press reaches only this PC: send it to the simulation as a command (`mealkit::sim::sendCommand`, the row number in it) and act on it in `World::step()`, so every player sees the same result.
+
 ## Version history
 
 - 0.1.0: first version
