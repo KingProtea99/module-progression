@@ -1,7 +1,7 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name progression
-version 0.1.1
+version 0.1.2
 engine 0.9.74
 title Levels and Skills
 summary Experience, levels and a skill list you spend points on, written as text

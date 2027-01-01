@@ -2,7 +2,7 @@
 
 Experience fills a level bar, each level gives skill points, and players spend them on a list of skills you write as text.
 
-- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.2, engine 0.9.74 or later, requires the `sim` engine module
 - State: `progression::Hero`
 - Code: `sim/Progression.h` (rules and saving), `sim/ProgressionSystem.cpp` (registered system), `view/ProgressionView.h` (screen), `editor/Demo.cpp` (demo in the editor)
 
@@ -63,6 +63,8 @@ run progression.gain
 amount 50
 ```
 
+**Respawns.** On `kind Pawn`, experience, level and skills belong to that one character object. If your game makes a new Pawn at every respawn (projects from the templates do after a fall), the new one starts over. Either let the same Pawn come back, as `health` does with `respawn`, or have the game declare a `Player` kind and put the system there. That takes a little code: `systems.setup(composition, {"Pawn", "Player"}, ...)`, `systems.place(state.parts, "Player", slot, tick)` for every player at match start and when one joins, and `mealkit::sim::Id<PlayerSlot>{slot, 1}` as the id for `systems.act`. A flow row stays with the object that reported the event, so it does not reach from a `Pawn` system to a `Player` system.
+
 ## From code
 
 ```cpp
@@ -85,4 +87,5 @@ A button press reaches only this PC: send it to the simulation as a command (`me
 
 ## Version history
 
+- 0.1.2: the docs say what a respawn resets on `kind Pawn`, and how to keep it
 - 0.1.0: first version
