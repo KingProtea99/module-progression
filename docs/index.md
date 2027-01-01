@@ -2,9 +2,9 @@
 
 Experience fills a level bar, each level gives skill points, and players spend them on a list of skills you write as text.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `progression::Hero`
-- Code: `sim/Progression.h` (rules and saving), `sim/ProgressionSystem.cpp` (registered system), `view/ProgressionView.h` (screen)
+- Code: `sim/Progression.h` (rules and saving), `sim/ProgressionSystem.cpp` (registered system), `view/ProgressionView.h` (screen), `editor/Demo.cpp` (demo in the editor)
 
 ## Adding
 
